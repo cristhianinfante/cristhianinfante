@@ -33,7 +33,7 @@ I architect and ship local-first web applications, agentic AI workflows (MCP / n
 ---
 
 ### Connect
-- **Portfolio:** [github.com/cristhianinfante/CIR-PROFILE](https://github.com/cristhianinfante/CIR-PROFILE) *(Live URL deploying via Vercel)*
+- **Portfolio:** [https://cristhian-infante.vercel.app/](https://cristhian-infante.vercel.app/) *(Live URL deploying via Vercel)*
 - **LinkedIn:** [linkedin.com/in/csir23](https://linkedin.com/in/csir23)
 - **Email:** [cs.infanter@gmail.com](mailto:cs.infanter@gmail.com)
 - **WhatsApp:** [+51 983 716 143](https://wa.me/51983716143)
